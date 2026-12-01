@@ -30,15 +30,15 @@ Sistema desenvolvido para a Prefeitura de Amparo, com o objetivo de monitorar po
 
 ### Cadastro de usuário
 
-![Cadastro de usuário](./backend_residuos/docs/cadastrar_usuarios.png)
+![Cadastro de usuário](./cadastrar_usuarios.png)
 
 ### Listagem de usuários
 
-![Listagem de usuários](./backend_residuos/docs/listar_usuarios.png)
+![Listagem de usuários](./listar_usuarios.png)
 
 ### Alteração de usuário
 
-![Alteração de usuário](./backend_residuos/docs/alterar_usuarios.png)
+![Alteração de usuário](./alterar_usuarios.png)
 
 ### Exclusão de usuário
 
